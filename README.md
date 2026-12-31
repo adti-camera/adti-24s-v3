@@ -4,11 +4,6 @@ The ADTi 24S V3 is the fourth generation of ADTi's 24MP APS-C drone/UAV mapping 
 
 Official product page: [https://www.adti.camera/products/adti-24mp-24s-v3-surveyor-lite-drone-mapping-cameras](https://www.adti.camera/products/adti-24mp-24s-v3-surveyor-lite-drone-mapping-cameras)
 
-> This documentation set is prepared from the official ADTi product
-> page above. Anything the page does not state is marked as not
-> specified / to confirm in the specifications — verify against your
-> unit's user manual before integration or flight.
-
 ## Highlights
 
 - Sony 24MP APS-C CMOS sensor
@@ -45,6 +40,3 @@ Set parameters with the buttons on the ADTi control screen.
 - [Camera Assistant software](software/README.md)
 - [Documentation history](CHANGELOG.md)
 
-## Notes
-
-- Weight listed as both 143 g and 133 g; focal length multiplier listed as 3.13x (likely page error); shutter-interval sentence names the 24S V1; geotagging/POS, lens options, QGC/RTSP and Camera Assistant support not specified; 'PIX4' wording reproduced as-is.
